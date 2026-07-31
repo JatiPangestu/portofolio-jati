@@ -45,7 +45,7 @@ const config: Config = {
       },
       // ... sisanya tetap sama
       fontFamily: {
-        geist: ['var(--font-geist-sans)', 'Inter', 'sans-serif'],
+        geist: ['var(--font-geist-sans)', 'iter', 'sans-serif'],
       },
       borderRadius: {
         lg: 'var(--radius)',
