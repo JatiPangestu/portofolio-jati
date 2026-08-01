@@ -66,9 +66,9 @@ export default function Hero() {
           {/* Glow cursor effect */}
           <div className="relative inline-block">
             <div className="absolute inset-0 bg-gradient-to-r from-primary-accent/30 to-secondary-accent/30 blur-2xl -z-10 scale-150" />
-            <h1 className="text-5xl md:text-7xl lg:text-8xl font-bold tracking-tight mb-4">
-              JATI PANGESTU
-            </h1>
+            <h1 className="text-5xl md:text-7xl lg:text-8xl font-bold tracking-tight mb-4 text-white">
+  JATI PANGESTU
+</h1>
           </div>
 
           <div className="text-xl md:text-2xl lg:text-3xl text-text/80 mb-6 h-12">

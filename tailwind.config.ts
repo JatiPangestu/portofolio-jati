@@ -14,8 +14,8 @@ const config: Config = {
         background: '#0F172A',
         secondary: '#111827',
         // card: '#1E293B',  // ← HAPUS BARIS INI (duplikat)
-        'primary-accent': '#3B82F6',
-        'secondary-accent': '#8B5CF6',
+        'primary-accent': '#FFFFFF',
+        'secondary-accent': '#F0F0F0',
         text: '#F8FAFC',
         border: 'hsl(var(--border))',
         input: 'hsl(var(--input))',

@@ -89,7 +89,7 @@
     box-shadow: 0 0 60px -10px rgba(139, 92, 246, 0.3);
   }
   .text-gradient {
-    @apply bg-gradient-to-r from-primary-accent to-secondary-accent bg-clip-text text-transparent;
+    @apply bg-gradient-to-r from-white to-gray-300 bg-clip-text text-transparent;
   }
   .text-gradient-hero {
     background: linear-gradient(to right, #3B82F6, #8B5CF6, #3B82F6);
@@ -102,4 +102,13 @@
   .animation-delay-2000 {
     animation-delay: 2s;
   }
+  .text-gradient-white {
+  background: linear-gradient(to right, #ffffff, #e0e0e0, #ffffff);
+  background-size: 300% 300%;
+  animation: gradient 6s ease infinite;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
 }
+}
+

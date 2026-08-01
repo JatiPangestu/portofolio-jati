@@ -85,14 +85,14 @@ export default function Contact() {
                   />
                 </div>
                 <Button
-                  type="submit"
-                  size="lg"
-                  className="w-full gap-2"
-                  disabled={isSubmitting}
-                >
-                  <Send size={18} />
-                  {isSubmitting ? 'Mengirim...' : 'Kirim Pesan'}
-                </Button>
+  type="submit"
+  size="lg"
+  className="w-full gap-2 bg-white text-black hover:bg-gray-100"
+  disabled={isSubmitting}
+>
+  <Send size={18} />
+  {isSubmitting ? 'Mengirim...' : 'Kirim Pesan'}
+</Button>
               </form>
             </Card>
           </ScrollReveal>

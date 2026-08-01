@@ -133,15 +133,15 @@ export default function Projects() {
                         </Link>
                       </Button>
                       <Button
-                        size="sm"
-                        className="gap-2"
-                        asChild
-                      >
-                        <Link href={project.demo} target="_blank">
-                          <ExternalLink size={16} />
-                          Demo
-                        </Link>
-                      </Button>
+  size="sm"
+  className="gap-2 bg-white text-black hover:bg-gray-100"
+  asChild
+>
+  <Link href={project.demo} target="_blank">
+    <ExternalLink size={16} />
+    Demo
+  </Link>
+</Button>
                     </div>
                   </CardContent>
                 </Card>
