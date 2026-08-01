@@ -110,5 +110,15 @@
   -webkit-text-fill-color: transparent;
   background-clip: text;
 }
+/* Untuk efek 3D yang lebih smooth */
+.perspective-3d {
+  perspective: 1200px;
+  perspective-origin: 50% 50%;
+}
+
+/* Untuk elemen yang menggunakan translateZ */
+.translate-z {
+  transform: translateZ(10px);
+}
 }
 

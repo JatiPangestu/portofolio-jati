@@ -9,14 +9,13 @@ import Footer from '@/components/layout/Footer';
 export const metadata: Metadata = {
   metadataBase: new URL('https://jatipangestu.dev'),
   title: {
-    default: 'Jati Pangestu | Full Stack Developer & AI Enthusiast',
+    default: 'Jati Pangestu | Machine Learning Engineer',
     template: '%s | Jati Pangestu',
   },
   description:
-    'Portofolio pribadi Jati Pangestu - Full Stack Developer, Machine Learning Engineer, dan AI Enthusiast. Spesialis di React, Next.js, Python, dan Laravel.',
+    'Portofolio pribadi Jati Pangestu - Machine Learning Engineer, dan AI Enthusiast. Spesialis di React, Next.js, Python, dan Laravel.',
   keywords: [
     'Jati Pangestu',
-    'Full Stack Developer',
     'Machine Learning Engineer',
     'AI Enthusiast',
     'Portofolio',
@@ -32,9 +31,9 @@ export const metadata: Metadata = {
     type: 'website',
     locale: 'id_ID',
     url: 'https://jatipangestu.dev',
-    title: 'Jati Pangestu | Full Stack Developer & AI Enthusiast',
+    title: 'Jati Pangestu | Machine Learning Engineer',
     description:
-      'Portofolio pribadi Jati Pangestu - Full Stack Developer, Machine Learning Engineer, dan AI Enthusiast.',
+      'Portofolio pribadi Jati Pangestu - Machine Learning Engineer, dan AI Enthusiast.',
     siteName: 'Jati Pangestu Portfolio',
     images: [
       {
@@ -47,9 +46,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Jati Pangestu | Full Stack Developer & AI Enthusiast',
+    title: 'Jati Pangestu | Machine Learning Enginer',
     description:
-      'Portofolio pribadi Jati Pangestu - Full Stack Developer, Machine Learning Engineer, dan AI Enthusiast.',
+      'Portofolio pribadi Jati Pangestu - Machine Learning Engineer, dan AI Enthusiast.',
     images: ['/og-image.jpg'],
   },
   robots: {

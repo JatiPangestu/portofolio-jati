@@ -1,7 +1,6 @@
 'use client';
 
 import { motion } from 'framer-motion';
-import Image from 'next/image';
 import { Card, CardContent } from '@/components/ui/card';
 import { Code, Award, Clock, Cpu } from 'lucide-react';
 import ScrollReveal from '@/components/shared/ScrollReveal';
@@ -28,38 +27,12 @@ export default function About() {
           </div>
         </ScrollReveal>
 
-        <div className="grid lg:grid-cols-2 gap-12 items-center">
-          {/* Photo */}
-          <ScrollReveal direction="left">
-            <div className="relative flex justify-center">
-              <div className="relative w-64 h-64 md:w-80 md:h-80">
-                {/* Glow background */}
-                <div className="absolute inset-0 rounded-full bg-gradient-to-tr from-primary-accent to-secondary-accent blur-2xl opacity-20 animate-pulse" />
-                
-                {/* Foto profil */}
-                <div className="relative w-full h-full rounded-full overflow-hidden border-4 border-white/10 shadow-2xl">
-                  <Image
-                    src="/profil-portofolio.jpeg"
-                    alt="Nama Anda"
-                    fill
-                    className="object-cover object-top"
-                    priority
-                  />
-                </div>
-                
-                {/* Ikon di pojok */}
-                <div className="absolute -bottom-2 -right-2 w-16 h-16 rounded-full glass border border-white/10 flex items-center justify-center">
-                  <span className="text-2xl">👨‍💻</span>
-                </div>
-              </div>
-            </div>
-          </ScrollReveal>
-
-          {/* Content */}
-          <div>
-            <ScrollReveal direction="right">
+        {/* Konten - Full Center, Tanpa Foto */}
+        <div className="max-w-3xl mx-auto">
+          <ScrollReveal direction="up">
+            <div className="text-center">
               <h3 className="text-2xl font-semibold mb-4">
-                Full Stack Developer &amp; AI Enthusiast
+                Machine Learning Engineer
               </h3>
               <p className="text-text/70 leading-relaxed mb-6">
                 Saya adalah seorang pengembang perangkat lunak dengan minat besar
@@ -74,8 +47,8 @@ export default function About() {
                 adalah alat untuk menciptakan perubahan positif.
               </p>
 
-              {/* Stats */}
-              <div className="grid grid-cols-2 gap-4">
+              {/* Stats - Tetap 2 kolom di tengah */}
+              <div className="grid grid-cols-2 gap-4 max-w-2xl mx-auto">
                 {stats.map((stat, index) => (
                   <Card
                     key={index}
@@ -93,8 +66,8 @@ export default function About() {
                   </Card>
                 ))}
               </div>
-            </ScrollReveal>
-          </div>
+            </div>
+          </ScrollReveal>
         </div>
       </div>
     </section>

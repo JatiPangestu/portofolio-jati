@@ -9,7 +9,7 @@ import ScrollReveal from '@/components/shared/ScrollReveal';
 const experiences = [
   {
     id: 1,
-    title: 'Full Stack Developer',
+    title: 'Machine Learning Engineer',
     company: 'Tech Inovasi Digital',
     location: 'Jakarta, Indonesia',
     period: '2023 - Sekarang',

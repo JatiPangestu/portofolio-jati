@@ -68,14 +68,10 @@ export default function Navbar() {
             : 'bg-transparent py-5'
         )}
       >
-        <div className="container mx-auto px-4 md:px-6 flex items-center justify-between">
-          <Link
-            href="#home"
-            className="text-xl font-bold text-gradient tracking-tight"
-          >
-            Jati
-          </Link>
-
+        {/* --- BAGIAN INI DIUBAH --- */}
+        {/* Dari 'justify-between' menjadi 'justify-end md:justify-center' */}
+        <div className="container mx-auto px-4 md:px-6 flex items-center justify-end md:justify-center">
+          
           {/* Desktop Nav */}
           <div className="hidden md:flex items-center gap-1">
             {navItems.map((item) => (
@@ -112,7 +108,7 @@ export default function Navbar() {
         </div>
       </motion.nav>
 
-      {/* Mobile Menu Overlay */}
+      {/* Mobile Menu Overlay (Tidak berubah) */}
       <motion.div
         initial={false}
         animate={isMobileMenuOpen ? { opacity: 1, x: 0 } : { opacity: 0, x: '100%' }}
